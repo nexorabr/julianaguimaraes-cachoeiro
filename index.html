@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Juliana Guimarães Doceria | Cachoeiro de Itapemirim</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#1e0f0c;--ouro:#d4a64a;--creme:#f8efe2;--fram:#a8324a;--tinta:#2a1712;--m:20px}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}
+body{font-family:Outfit,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Bellefair,serif;font-weight:400;line-height:1.05}
+a{color:inherit}
+.w{padding:72px var(--m);max-width:1100px;margin:0 auto}
+.rot{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--fram);margin-bottom:14px}
+.top .rot,.esc .rot{color:var(--ouro)}
+.esc{background:var(--noite);color:var(--creme)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--ouro);color:var(--noite);font-weight:600;text-decoration:none;border-radius:2px;letter-spacing:.02em}
+.btn.o{background:transparent;border:1px solid var(--ouro);color:var(--creme)}
+header.bar{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:16px var(--m);color:var(--creme)}
+header.bar b{font-family:Bellefair,serif;font-weight:400;font-size:20px}
+header.bar a{font-size:14px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--ouro);padding:6px 0}
+.top{display:grid;grid-template-columns:minmax(0,1fr);background:var(--noite);color:var(--creme)}
+.top .pic{aspect-ratio:1/1;overflow:hidden}.top .pic img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px var(--m) 56px;border-top:3px solid var(--ouro)}
+.top h1{font-size:clamp(46px,13vw,84px);margin:8px 0 18px}
+.top h1 em{color:var(--ouro);font-style:normal}
+.top p.l{font-size:18px;max-width:30em;opacity:.9;margin-bottom:28px}
+.bt{display:flex;flex-wrap:wrap;gap:12px}
+.faixa{background:var(--ouro);color:var(--noite);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center}
+.faixa div{padding:22px 8px;border-right:1px solid rgba(30,15,12,.25)}.faixa div:last-child{border:0}
+.faixa b{display:block;font-family:Bellefair,serif;font-size:30px;font-weight:400;line-height:1}.faixa span{font-size:13px;font-weight:500}
+.sec h2{font-size:clamp(36px,9vw,60px);margin-bottom:12px}
+.sec .sub{max-width:34em;margin-bottom:36px;opacity:.85}
+.vit{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:1px solid rgba(42,23,18,.12)}
+.card .pic{aspect-ratio:4/5}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .ct{padding:22px 22px 26px}.card h3{font-size:32px;margin-bottom:8px}.card p{margin-bottom:16px;opacity:.85}
+.lk{display:inline-block;font-weight:600;color:var(--fram);text-decoration:none;border-bottom:2px solid var(--ouro);padding:10px 0;min-height:44px}
+.frase{text-align:left}.frase p{font-family:Bellefair,serif;font-size:clamp(34px,9vw,64px);line-height:1.1;max-width:18em}
+.casa{display:grid;gap:28px}.casa .pic{aspect-ratio:3/4}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa h2{font-size:clamp(36px,9vw,56px);margin-bottom:16px}.casa p{margin-bottom:14px;opacity:.92}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal figure{position:relative;aspect-ratio:3/4;overflow:hidden}.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure:nth-child(3n+1){grid-column:1/-1;aspect-ratio:4/3}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(30,15,12,.78));color:#fff;font-size:14px}
+blockquote{border-left:3px solid var(--ouro);padding:6px 0 6px 20px;margin-bottom:34px}
+blockquote p{font-family:Bellefair,serif;font-size:26px;line-height:1.25}cite{display:block;margin-top:10px;font-style:normal;font-size:14px;opacity:.75}
+form[data-pedido]{background:#fff;color:var(--tinta);padding:24px;border:1px solid rgba(42,23,18,.12)}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}legend{font-family:Bellefair,serif;font-size:28px;margin-bottom:12px}
+form label:has(input[type=checkbox]){border:1px solid rgba(42,23,18,.25);padding:10px 16px;display:flex;align-items:center;background:var(--creme)}
+form label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme);border-color:var(--noite)}
+form label:has(:focus-visible){outline:3px solid var(--fram);outline-offset:2px}
+form input[type=text]{border:1px solid rgba(42,23,18,.3);padding:0 14px;font-family:inherit;margin:8px 0 16px;background:var(--creme)}
+form [data-msg]{background:var(--creme);padding:14px;font-size:15px;margin-bottom:18px;border-left:3px solid var(--ouro)}
+details{border-bottom:1px solid rgba(248,239,226,.25)}summary{font-family:Bellefair,serif;font-size:24px}details p{padding:0 0 20px;opacity:.88}
+.hor{display:grid;gap:28px}.hor table{width:100%;border-collapse:collapse}.hor td{padding:12px 0;border-bottom:1px solid rgba(42,23,18,.18)}.hor td:last-child{text-align:right;font-weight:600}
+.hor address{font-style:normal;margin-bottom:20px;font-size:19px}
+footer{background:var(--noite);color:var(--creme);padding:36px var(--m) 130px;font-size:14px;text-align:center;opacity:1}
+.fix{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .35s;box-shadow:0 8px 24px rgba(0,0,0,.3)}.fix.on{transform:none}
+@media(min-width:900px){
+ .top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh}.top .pic{aspect-ratio:auto;order:2;height:100%}
+ .top .tx{display:flex;flex-direction:column;justify-content:center;padding:100px 64px;border-top:0;border-right:3px solid var(--ouro)}
+ .vit{grid-template-columns:repeat(2,minmax(0,1fr))}.vit .card:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}.vit .card:last-child .pic{aspect-ratio:auto;min-height:420px}
+ .casa{grid-template-columns:1fr 1fr;align-items:center;gap:64px}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal figure:nth-child(3n+1){grid-column:auto;aspect-ratio:3/4}
+ .hor{grid-template-columns:1fr 1fr;gap:64px}.fix{display:none}footer{padding-bottom:40px}
+}
+</style></head><body>
+<header class="bar"><b>Juliana Guimarães</b><a data-btn data-botao-topo href="#pedido">Fazer pedido</a></header>
+<section class="top"><div class="pic" data-abre="0"><img src="img/fruta-b.jpg" alt="Bolo com frutas e cobertura de chocolate" style="object-position:50% 40%"></div>
+<div class="tx"><p class="rot" data-abre="1">Doceria · Centro de Cachoeiro</p><h1 data-abre="2">Bolos que <em>chegam</em> na mesa com festa.</h1><p class="l" data-abre="3">Bolos decorados, doces e brigadeiros da Juliana Guimarães Doceria. Escolha o seu e peça direto pelo WhatsApp.</p>
+<div class="bt" data-abre="4" data-cta-topo><a data-btn class="btn" href="#pedido">Montar meu pedido</a><a data-btn class="btn o" href="#vitrine">Ver os bolos</a></div></div></section>
+<div class="faixa"><div><b>4,7</b><span>nota no Google</span></div><div><b>87</b><span>avaliações</span></div><div><b>Centro</b><span>Cachoeiro</span></div></div>
+<section class="sec" id="vitrine"><div class="w"><p class="rot">A vitrine</p><h2>Escolha o seu</h2><p class="sub">Cinco jeitos de acertar na festa, no presente ou no café da tarde. Toque em “Pedir este” e a mensagem já vai pronta.</p><div class="vit"><article class="card" data-entra="foto"><div class="pic"><img src="img/fruta-a.jpg" alt="Bolo com frutas" loading="lazy"></div><div class="ct"><h3>Bolo com frutas</h3><p>Para a mesa de aniversário que precisa chegar linda. Combine tamanho e data pelo WhatsApp.</p><a data-btn class="lk" href="https://wa.me/5528999213292?text=Oi%2C%20Juliana%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20bolo%20com%20frutas.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/bombom-a.jpg" alt="Bolo com bombons" loading="lazy"></div><div class="ct"><h3>Bolo com bombons</h3><p>Para quem ama chocolate de verdade e quer um bolo que enche os olhos na festa.</p><a data-btn class="lk" href="https://wa.me/5528999213292?text=Oi%2C%20Juliana%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20bolo%20com%20bombons.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/floral-a.jpg" alt="Bolo floral" loading="lazy"></div><div class="ct"><h3>Bolo floral</h3><p>Para presentear alguém, comemorar uma data especial ou enfeitar a mesa.</p><a data-btn class="lk" href="https://wa.me/5528999213292?text=Oi%2C%20Juliana%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20bolo%20floral.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/kit-a.jpg" alt="Bolo de Kit Kat" loading="lazy"></div><div class="ct"><h3>Bolo de Kit Kat</h3><p>Para a festa que pede um bolo que todo mundo quer fotografar antes de cortar.</p><a data-btn class="lk" href="https://wa.me/5528999213292?text=Oi%2C%20Juliana%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20bolo%20de%20Kit%20Kat.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/vitrine-a.jpg" alt="Brigadeiros" loading="lazy"></div><div class="ct"><h3>Brigadeiros</h3><p>Da vitrine para a sua caixinha: escolha os sabores no balcão ou combine as encomendas pelo WhatsApp.</p><a data-btn class="lk" href="https://wa.me/5528999213292?text=Oi%2C%20Juliana%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20brigadeiros.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article></div></div></section>
+<section class="esc frase"><div class="w"><p data-palavras>Todo bolo é feito para um momento que alguém vai guardar na memória.</p></div></section>
+<section class="sec"><div class="w casa"><div data-entra="foto"><div class="pic"><img src="img/floral-a.jpg" alt="Bolo decorado com flores coloridas" loading="lazy" style="object-position:50% 30%"></div></div><div><p class="rot">A casa</p><h2>No Centro, pertinho de você</h2><p>A Juliana Guimarães Doceria fica na R. Brahim Antônio Seder, 29, no Centro de Cachoeiro de Itapemirim.</p><p>Quem passa lá encontra bolos, doces e brigadeiros na vitrine, e clientes elogiam o lugar: lindo, agradável e aconchegante.</p><p>Para encomendar um bolo, o caminho mais curto é o WhatsApp.</p><a data-btn class="btn" style="margin-top:10px;background:var(--noite);color:var(--creme)" href="#pedido">Fazer encomenda</a></div></div></section>
+<section class="esc sec"><div class="w"><p class="rot">Galeria</p><h2>De pertinho</h2><p class="sub">Detalhes que você só percebe quando o bolo está na sua frente.</p><div class="gal"><figure><img src="img/fruta-b.jpg" alt="Frutas por cima, camadas por dentro" loading="lazy"><figcaption>Frutas por cima, camadas por dentro</figcaption></figure><figure><img src="img/bombom-b.jpg" alt="Bombons sobre o creme" loading="lazy"><figcaption>Bombons sobre o creme</figcaption></figure><figure><img src="img/floral-b.jpg" alt="Flores de verdade na cobertura" loading="lazy"><figcaption>Flores de verdade na cobertura</figcaption></figure><figure><img src="img/kit-b.jpg" alt="Bombons e Kit Kat" loading="lazy"><figcaption>Bombons e Kit Kat</figcaption></figure><figure><img src="img/floral-c.jpg" alt="Pintura em dourado na lateral" loading="lazy"><figcaption>Pintura em dourado na lateral</figcaption></figure><figure><img src="img/bombom-c.jpg" alt="Recheio de chocolate à mostra" loading="lazy"><figcaption>Recheio de chocolate à mostra</figcaption></figure><figure><img src="img/kit-c.jpg" alt="Laço vermelho e preto" loading="lazy"><figcaption>Laço vermelho e preto</figcaption></figure><figure><img src="img/fruta-c.jpg" alt="Calda de chocolate escorrendo" loading="lazy"><figcaption>Calda de chocolate escorrendo</figcaption></figure><figure><img src="img/vitrine-b.jpg" alt="Vitrine de brigadeiros" loading="lazy"><figcaption>Vitrine de brigadeiros</figcaption></figure></div></div></section>
+<section class="sec"><div class="w"><p class="rot">Quem já foi</p><h2>Quem deu 5 estrelas</h2><p class="sub">Avaliações de clientes no Google, do jeito que foram escritas.</p><blockquote><p>“Uma delícia de sobremesas e de lugar. A gente até esquece que está em Cachoeiro no meio do centro.”</p><cite>Melissa M. · 5 estrelas no Google</cite></blockquote><blockquote><p>“Eu amo esse lugar. Se vou à Cachoeiro, faço questão de me deliciar com estas delícias e gostosuras. Lugar lindo, agradável e aconchegante. Super confortável. Atendimento de excelência. Bolos e doces divinamente perfeitos.”</p><cite>Camille F. · 5 estrelas no Google</cite></blockquote><blockquote><p>“Uma experiência completa, a fatia de bolo estava uma delícia, morangos frescos, camada generosa de recheio, café saboroso, equipe atenciosa e ambiente confortável e lindo!!!”</p><cite>Debora O. · 5 estrelas no Google</cite></blockquote></div></section>
+<section class="esc sec" id="pedido"><div class="w"><p class="rot">Pedido</p><h2>Monte o seu pedido</h2><p class="sub">Marque o que você quer e a mensagem se escreve sozinha. É só enviar.</p>
+<form data-pedido="5528999213292" data-oi="Oi, Juliana! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer uma encomenda" data-fim="Pode me passar valores e disponibilidade?"><fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="um bolo com frutas">Bolo com frutas</label><label><input type="checkbox" value="um bolo com bombons">Bolo com bombons</label><label><input type="checkbox" value="um bolo floral">Bolo floral</label><label><input type="checkbox" value="um bolo de Kit Kat">Bolo de Kit Kat</label><label><input type="checkbox" value="brigadeiros">Brigadeiros</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Juliana! Vim pelo site e quero fazer uma encomenda.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5528999213292" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="esc sec" style="border-top:1px solid rgba(248,239,226,.2)"><div class="w"><p class="rot">Dúvidas</p><h2>Antes de pedir</h2><div style="margin-top:24px">
+<details><summary>Como faço uma encomenda?</summary><p>Monte o pedido aqui no site e envie no WhatsApp. A Juliana responde com os detalhes.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores dependem do bolo e do tamanho. Pergunte no WhatsApp.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Dá para ir até a doceria?</summary><p>Dá. Fica na R. Brahim Antônio Seder, 29, no Centro de Cachoeiro de Itapemirim.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sexta, das 10h30 às 19h. Sábado, das 10h30 às 18h. Domingo fechado.</p></details>
+</div></div></section>
+<section class="sec"><div class="w hor"><div><p class="rot">Horário e endereço</p><h2 style="font-size:clamp(36px,9vw,56px);margin-bottom:18px">Venha nos visitar</h2><address>R. Brahim Antônio Seder, 29<br>Centro, Cachoeiro de Itapemirim - ES<br>CEP 29300-065</address><a data-btn class="btn" style="background:var(--noite);color:var(--creme)" href="https://maps.google.com/?cid=11592541966940294561" target="_blank" rel="noopener">Abrir no mapa</a></div>
+<table><tr><td>Segunda a sexta</td><td>10h30 – 19h</td></tr><tr><td>Sábado</td><td>10h30 – 18h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div></section>
+<footer>Juliana Guimarães Doceria · Cachoeiro de Itapemirim - ES</footer>
+<a data-btn class="btn fix" href="https://wa.me/5528999213292?text=Oi%2C%20Juliana%21%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.querySelector('.fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
